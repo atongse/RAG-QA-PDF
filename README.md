@@ -28,13 +28,14 @@ It allows users to upload PDF documents, store them as embeddings, expand user q
 ---
 
 ## 📂 Project Structure
+```
 .
 ├── app.py
 ├── data/ # Uploaded PDFs
 ├── chromadb/ # Persistent vector store
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## ⚙️ Prerequisites
