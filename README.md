@@ -47,14 +47,16 @@ Pull required models:
 ```bash
 ollama pull gemma3
 ollama pull all-minilm
-
+```
 2️⃣ Install dependencies
+```
 pip install -r requirements.txt
-
+```
 ▶️ How to Run the App
+```
 streamlit run app.py
-
-🧪 How to Use
+```
+## 🧪 How to Use
 
 Upload PDF files from the sidebar
 
